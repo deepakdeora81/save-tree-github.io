@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Save Trees | Protect Our Future</title>
+    <style>
+        /* General Styles */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            color: #333;
+            background-color: #f4f9f4;
+        }
+
+        /* Navigation */
+        nav {
+            background: #2d5a27;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        /* Hero Section */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        header h1 { font-size: 3.5rem; margin-bottom: 0.5rem; }
+        header p { font-size: 1.2rem; }
+
+        /* Content Sections */
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #2d5a27;
+            margin-bottom: 2rem;
+        }
+
+        /* Grid for Benefits */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        /* Image Gallery */
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+
+        .gallery img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 5px;
+            transition: transform 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Footer */
+        footer {
+            background: #2d5a27;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        .btn {
+            background: #78a75a;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <strong>GreenEarth Initiative</strong>
+    </nav>
+
+    <header>
+        <h1>Plant a Tree, Plant a Hope</h1>
+        <p>Join us in protecting the lungs of our planet.</p>
+        <br>
+        <a href="#join" class="btn">Take Action Now</a>
+    </header>
+
+    <div class="container">
+        <section>
+            <h2 class="section-title">Why Trees Matter</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Clean Air</h3>
+                    <p>Trees absorb CO2 and release oxygen, helping us breathe cleaner, fresher air.</p>
+                </div>
+                <div class="card">
+                    <h3>Biodiversity</h3>
+                    <p>Forests are home to over 80% of the world's terrestrial biodiversity.</p>
+                </div>
+                <div class="card">
+                    <h3>Climate Control</h3>
+                    <p>Trees cool the planet by providing shade and releasing water vapor.</p>
+                </div>
+            </div>
